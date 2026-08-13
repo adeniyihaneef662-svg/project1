@@ -1,0 +1,8 @@
+user_data = {
+    "name": "NAME",
+    "weight": "WEIGHT",
+    "height": "HEIGHT",
+    "phobia": "PHOBIA",
+    "budget": "BUDGET"
+}
+
