@@ -7,7 +7,8 @@ flight = [
     "price_premium_economy": "$2100",
     "price_business_class": "$5500",
     "price_first_class": "$8500",
-    }]
+    }
+    ]
     
 flight =[
     {
@@ -18,5 +19,6 @@ flight =[
     "price_premium_economy": "$2200",
     "price_business_class": "$6000",
     "price_first_class": "$9000",
-    }]
+    }
+    ]
 
