@@ -26,7 +26,13 @@ def ticket():
 
 ticket()
 
+def show_payment_plan(price):
+    print("\---Payment Plan---")
+    print(f"1.pay in full: ${price:,}")
+    print(f"2.pay in 3 months: ${price/3:,.2f} per month")
+    print(f"3.pay in 6 months: ${price/6:,.2f} per month")
 
+choice=input("choose 1, 2, or 3:")return choice    
 
 
     
