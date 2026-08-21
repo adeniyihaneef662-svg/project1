@@ -32,7 +32,16 @@ def show_payment_plan(price):
     print(f"2.pay in 3 months: ${price/3:,.2f} per month")
     print(f"3.pay in 6 months: ${price/6:,.2f} per month")
 
-choice=input("choose 1, 2, or 3:")return choice    
+    choice=input("choose 1, 2, or 3:")return choice 
+print("\nAvailable flights:")
+for f in flights:
+    print(f"{f['flight_id']}: {f['from']} to {f['to']}")
 
+flight_choice=int(input(" pick flight number: "))
+chosen_flight=flights[flight_choice-1]
 
-    
+print("\n---OUR RECOMMENDATION FOR YOU---")
+print(f"hi {user['name']}, we suggest:")
+print(f"class: {class_suggested}")
+print(f"seat: {seat_suggested}")
+print(f"price: ${price:,}")
